@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantina da Escola - Exercício de Variáveis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            width: 100%;
+            max-width: 800px;
+            overflow: hidden;
+        }
+        
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 10px;
+            background: #f9f9f9;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+        
+        h2 {
+            color: #2E7D32;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #E8F5E9;
+        }
+        
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        
+        .console {
+            background: #272822;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            height: 200px;
+            overflow-y: auto;
+        }
+        
+        .console-line {
+            margin: 5px 0;
+            line-height: 1.4;
+        }
+        
+        .error {
+            color: #ff5555;
+        }
+        
+        .success {
+            color: #50fa7b;
+        }
+        
+        .warning {
+            color: #ffb86c;
+        }
+        
+        .btn {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: background 0.3s;
+            margin: 10px 5px;
+        }
+        
+        .btn:hover {
+            background: #388E3C;
+        }
+        
+        .btn-test {
+            background: #2196F3;
+        }
+        
+        .btn-test:hover {
+            background: #1976D2;
+        }
+        
+        .btn-reset {
+            background: #FF5722;
+        }
+        
+        .btn-reset:hover {
+            background: #D84315;
+        }
+        
+        .controls {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        
+        .test-area {
+            background: #E3F2FD;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        .explanation {
+            background: #FFF8E1;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #FFC107;
+        }
+        
+        .var-demo {
+            background: #E8F5E9;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #F5F5F5;
+            color: #616161;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 600px) {
+            .content {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            .btn {
+                width: 100%;
+                margin: 5px 0;
+            }
+            
+            .controls {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cantina da Escola - Exercício de Variáveis</h1>
+        </header>
+        
+        <div class="content">
+            <div class="section">
+                <h2>Passo 1 – Declarando Variáveis</h2>
+                
+                <div class="code-block">
+// Usando var para declarar o nome da cantina<br>
+var nomeCantina = "Cantina da Escola";<br>
+console.log("Bem-vindo à " + nomeCantina);<br><br>
+
+// Usando let para declarar a quantidade de salgados<br>
+let salgados = 20;<br>
+console.log("Temos " + salgados + " salgados disponíveis.");<br><br>
+
+// Usando const para declarar o preço fixo<br>
+const precoSalgado = 5;<br>
+console.log("Cada salgado custa R$" + precoSalgado);
+                </div>
+                
+                <button class="btn" onclick="runStep1()">Executar Passo 1</button>
+                
+                <div class="explanation">
+                    <strong>Explicação:</strong> Aqui declaramos três variáveis com diferentes tipos:
+                    <ul>
+                        <li><code>var</code> para o nome da cantina (escopo global/função)</li>
+                        <li><code>let</code> para a quantidade de salgados (pode ser alterada, escopo de bloco)</li>
+                        <li><code>const</code> para o preço (valor constante, não pode ser alterado)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Passo 2 – Atualizando Valores</h2>
+                
+                <div class="code-block">
+// Atualizando o número de salgados<br>
+salgados = salgados - 5;<br><br>
+
+// Calculando o total vendido<br>
+let totalVendido = 5 * precoSalgado;<br><br>
+
+console.log("Agora restam " + salgados + " salgados.");<br>
+console.log("A cantina vendeu R$" + totalVendido);
+                </div>
+                
+                <button class="btn" onclick="runStep2()">Executar Passo 2</button>
+                
+                <div class="explanation">
+                    <strong>Explicação:</strong> Aqui atualizamos a variável <code>salgados</code> (declarada com <code>let</code>) e calculamos o total vendido. Note que <code>precoSalgado</code> (declarado com <code>const</code>) permanece inalterado.
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Passo 3 – Testes Rápidos</h2>
+                
+                <div class="code-block">
+// Tentativa de modificar uma constante (deve gerar erro)<br>
+try {<br>
+&nbsp;&nbsp;precoSalgado = 6;<br>
+&nbsp;&nbsp;console.log("Preço alterado para R$" + precoSalgado);<br>
+} catch (erro) {<br>
+&nbsp;&nbsp;console.error(erro.message);<br>
+}<br><br>
+
+// Testando escopo de var e let<br>
+if (true) {<br>
+&nbsp;&nbsp;var testeVar = "Sou var";<br>
+&nbsp;&nbsp;let testeLet = "Sou let";<br>
+&nbsp;&nbsp;console.log(testeVar); // funciona<br>
+&nbsp;&nbsp;console.log(testeLet); // funciona<br>
+}<br><br>
+
+console.log(testeVar); // funciona (var vaza do bloco)<br>
+<br>
+try {<br>
+&nbsp;&nbsp;console.log(testeLet); // ERRO (let não está acessível)<br>
+} catch (erro) {<br>
+&nbsp;&nbsp;console.error(erro.message);<br>
+}
+                </div>
+                
+                <button class="btn btn-test" onclick="runStep3()">Executar Testes</button>
+                
+                <div class="explanation">
+                    <strong>Explicação:</strong> Estes testes mostram:
+                    <ul>
+                        <li>Variáveis <code>const</code> não podem ser reatribuídas</li>
+                        <li>Variáveis <code>var</code> têm escopo de função ou global e "vazam" de blocos</li>
+                        <li>Variáveis <code>let</code> têm escopo de bloco e não são acessíveis fora dele</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="test-area">
+                <h2>Console de Saída</h2>
+                <div id="console" class="console"></div>
+                
+                <div class="controls">
+                    <button class="btn" onclick="runAllSteps()">Executar Todos os Passos</button>
+                    <button class="btn btn-reset" onclick="clearConsole()">Limpar Console</button>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Exercício de JavaScript - Variáveis var, let e const</p>
+        </footer>
+    </div>
+
+    <script>
+        // Variáveis globais para o exercício
+        var nomeCantina = "Cantina da Escola";
+        let salgados = 20;
+        const precoSalgado = 5;
+        
+        // Elemento do console
+        const consoleElement = document.getElementById('console');
+        
+        // Função para adicionar mensagens ao console
+        function logToConsole(message, type = 'normal') {
+            const line = document.createElement('div');
+            line.className = `console-line ${type}`;
+            line.textContent = '> ' + message;
+            consoleElement.appendChild(line);
+            consoleElement.scrollTop = consoleElement.scrollHeight;
+            
+            // Também loga no console real do navegador
+            if (type === 'error') {
+                console.error(message);
+            } else {
+                console.log(message);
+            }
+        }
+        
+        // Função para limpar o console
+        function clearConsole() {
+            consoleElement.innerHTML = '';
+        }
+        
+        // Passo 1 - Declarando variáveis
+        function runStep1() {
+            logToConsole("Bem-vindo à " + nomeCantina);
+            logToConsole("Temos " + salgados + " salgados disponíveis.");
+            logToConsole("Cada salgado custa R$" + precoSalgado);
+        }
+        
+        // Passo 2 - Atualizando valores
+        function runStep2() {
+            salgados = salgados - 5;
+            let totalVendido = 5 * precoSalgado;
+            
+            logToConsole("Agora restam " + salgados + " salgados.");
+            logToConsole("A cantina vendeu R$" + totalVendido);
+        }
+        
+        // Passo 3 - Testes rápidos
+        function runStep3() {
+            // Tentativa de modificar constante
+            try {
+                precoSalgado = 6;
+                logToConsole("Preço alterado para R$" + precoSalgado);
+            } catch (erro) {
+                logToConsole(erro.message, 'error');
+            }
+            
+            // Testando escopo de var e let
+            if (true) {
+                var testeVar = "Sou var";
+                let testeLet = "Sou let";
+                logToConsole(testeVar); // funciona
+                logToConsole(testeLet); // funciona
+            }
+            
+            logToConsole(testeVar); // funciona (var vaza do bloco)
+            
+            try {
+                logToConsole(testeLet); // ERRO (let não está acessível)
+            } catch (erro) {
+                logToConsole(erro.message, 'error');
+            }
+        }
+        
+        // Executar todos os passos
+        function runAllSteps() {
+            clearConsole();
+            logToConsole("=== INICIANDO EXECUÇÃO DO PROGRAMA ===", 'success');
+            logToConsole("Executando Passo 1...");
+            runStep1();
+            logToConsole("Executando Passo 2...");
+            runStep2();
+            logToConsole("Executando Passo 3...");
+            runStep3();
+            logToConsole("=== EXECUÇÃO CONCLUÍDA ===", 'success');
+        }
+        
+        // Inicialização
+        clearConsole();
+        logToConsole("Clique nos botões para executar os passos do exercício.", 'warning');
+    </script>
+</body>
+</html>
